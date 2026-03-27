@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/xampp/htdocs/socmed_gadianoc/db/dbconnect.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_gadianoc/views/footer.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_gadianoc/index.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_gadianoc/views/header.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_gadianoc/models/signup_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_gadianoc/login.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_gadianoc/views/res/style.css</file>
+            <file>file:/C:/xampp/htdocs/socmed_gadianoc/models/login_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_gadianoc/profile.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_gadianoc/models/logout_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_gadianoc/models/add_post.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_gadianoc/models/load_user_post.php</file>
+        </group>
+    </open-files>
+</project-private>
